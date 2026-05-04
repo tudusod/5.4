@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="A">
+<div class="a">
+<h1> Contact Us </h1>
+<input type="text" placeholder="Our Mission"></input>
+<input type="password" placeholder="Our Vision"></input>
+<input type="text" placeholder="Our Values"></input>
+<button class="text2">Back Home</button>z
+</div>
+</div>
+</body>
+</html>
+
+
